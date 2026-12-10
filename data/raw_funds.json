@@ -11,14 +11,14 @@
     "benchmark_index": "NIFTY Midcap 150 Total Return Index",
     "fund_manager": "Chirag Setalvad",
     "launch_date": "01-Jan-2013",
-    "aum_in_cr": 100687.07,
-    "nav": 234.93,
-    "nav_date": "09-Dec-2026",
+    "aum_in_cr": 109847.79,
+    "nav": 232.817,
+    "nav_date": "10-Dec-2026",
     "portfolio_turnover": "13",
     "face_value": null,
     "groww_rating": 4,
     "crisil_rating": null,
-    "last_updated": "2026-12-09"
+    "last_updated": "2026-12-10"
   },
   {
     "scheme_name": "HDFC Flexi Cap Direct Plan Growth",
@@ -32,14 +32,14 @@
     "benchmark_index": "NIFTY 500 Total Return Index",
     "fund_manager": "Prashant Jain",
     "launch_date": "01-Jan-2013",
-    "aum_in_cr": 110441.27,
-    "nav": 2467.368,
-    "nav_date": "09-Dec-2026",
+    "aum_in_cr": 124983.04,
+    "nav": 2450.083,
+    "nav_date": "10-Dec-2026",
     "portfolio_turnover": "29",
     "face_value": null,
     "groww_rating": 5,
     "crisil_rating": null,
-    "last_updated": "2026-12-09"
+    "last_updated": "2026-12-10"
   },
   {
     "scheme_name": "HDFC Focused Fund Direct Growth",
@@ -53,14 +53,14 @@
     "benchmark_index": "NIFTY 500 Total Return Index",
     "fund_manager": "Vinay Kulkarni",
     "launch_date": "01-Jan-2013",
-    "aum_in_cr": 26955.9,
-    "nav": 291.626,
-    "nav_date": "09-Dec-2026",
+    "aum_in_cr": 30230.02,
+    "nav": 289.621,
+    "nav_date": "10-Dec-2026",
     "portfolio_turnover": "13",
     "face_value": null,
     "groww_rating": 5,
     "crisil_rating": null,
-    "last_updated": "2026-12-09"
+    "last_updated": "2026-12-10"
   },
   {
     "scheme_name": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
@@ -74,14 +74,14 @@
     "benchmark_index": "NIFTY 500 Total Return Index",
     "fund_manager": "Vinay Kulkarni",
     "launch_date": "01-Jan-2013",
-    "aum_in_cr": 15108.43,
-    "nav": 1607.831,
-    "nav_date": "09-Dec-2026",
+    "aum_in_cr": 16845.53,
+    "nav": 1594.821,
+    "nav_date": "10-Dec-2026",
     "portfolio_turnover": "32",
     "face_value": null,
     "groww_rating": 5,
     "crisil_rating": null,
-    "last_updated": "2026-12-09"
+    "last_updated": "2026-12-10"
   },
   {
     "scheme_name": "HDFC Large Cap Fund Direct Growth",
@@ -95,13 +95,13 @@
     "benchmark_index": "NIFTY 100 Total Return Index",
     "fund_manager": "Prashant Jain",
     "launch_date": "01-Jan-2013",
-    "aum_in_cr": 37466.3,
-    "nav": 1294.669,
-    "nav_date": "09-Dec-2026",
+    "aum_in_cr": 41863.23,
+    "nav": 1286.265,
+    "nav_date": "10-Dec-2026",
     "portfolio_turnover": "18",
     "face_value": null,
     "groww_rating": 4,
     "crisil_rating": null,
-    "last_updated": "2026-12-09"
+    "last_updated": "2026-12-10"
   }
 ]
