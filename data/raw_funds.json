@@ -12,13 +12,13 @@
     "fund_manager": "Chirag Setalvad",
     "launch_date": "01-Jan-2013",
     "aum_in_cr": 109847.79,
-    "nav": 233.351,
-    "nav_date": "11-Dec-2026",
+    "nav": 234.191,
+    "nav_date": "14-Dec-2026",
     "portfolio_turnover": "13",
     "face_value": null,
     "groww_rating": 4,
     "crisil_rating": null,
-    "last_updated": "2026-12-13"
+    "last_updated": "2026-12-14"
   },
   {
     "scheme_name": "HDFC Flexi Cap Direct Plan Growth",
@@ -33,13 +33,13 @@
     "fund_manager": "Prashant Jain",
     "launch_date": "01-Jan-2013",
     "aum_in_cr": 124983.04,
-    "nav": 2472.978,
-    "nav_date": "11-Dec-2026",
+    "nav": 2476.449,
+    "nav_date": "14-Dec-2026",
     "portfolio_turnover": "29",
     "face_value": null,
     "groww_rating": 5,
     "crisil_rating": null,
-    "last_updated": "2026-12-13"
+    "last_updated": "2026-12-14"
   },
   {
     "scheme_name": "HDFC Focused Fund Direct Growth",
@@ -54,13 +54,13 @@
     "fund_manager": "Vinay Kulkarni",
     "launch_date": "01-Jan-2013",
     "aum_in_cr": 30230.02,
-    "nav": 291.966,
-    "nav_date": "11-Dec-2026",
+    "nav": 292.439,
+    "nav_date": "14-Dec-2026",
     "portfolio_turnover": "13",
     "face_value": null,
     "groww_rating": 5,
     "crisil_rating": null,
-    "last_updated": "2026-12-13"
+    "last_updated": "2026-12-14"
   },
   {
     "scheme_name": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
@@ -75,13 +75,13 @@
     "fund_manager": "Vinay Kulkarni",
     "launch_date": "01-Jan-2013",
     "aum_in_cr": 16845.53,
-    "nav": 1605.834,
-    "nav_date": "11-Dec-2026",
+    "nav": 1606.144,
+    "nav_date": "14-Dec-2026",
     "portfolio_turnover": "32",
     "face_value": null,
     "groww_rating": 5,
     "crisil_rating": null,
-    "last_updated": "2026-12-13"
+    "last_updated": "2026-12-14"
   },
   {
     "scheme_name": "HDFC Large Cap Fund Direct Growth",
@@ -96,12 +96,12 @@
     "fund_manager": "Prashant Jain",
     "launch_date": "01-Jan-2013",
     "aum_in_cr": 41863.23,
-    "nav": 1300.145,
-    "nav_date": "11-Dec-2026",
+    "nav": 1302.04,
+    "nav_date": "14-Dec-2026",
     "portfolio_turnover": "18",
     "face_value": null,
     "groww_rating": 4,
     "crisil_rating": null,
-    "last_updated": "2026-12-13"
+    "last_updated": "2026-12-14"
   }
 ]
