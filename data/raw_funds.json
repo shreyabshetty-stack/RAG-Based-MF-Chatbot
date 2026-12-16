@@ -12,19 +12,19 @@
     "fund_manager": "Chirag Setalvad",
     "launch_date": "01-Jan-2013",
     "aum_in_cr": 109847.79,
-    "nav": 234.191,
-    "nav_date": "14-Dec-2026",
+    "nav": 234.709,
+    "nav_date": "15-Dec-2026",
     "portfolio_turnover": "13",
     "face_value": null,
     "groww_rating": 4,
     "crisil_rating": null,
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-16"
   },
   {
     "scheme_name": "HDFC Flexi Cap Direct Plan Growth",
     "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
     "isin": "INF179K01UT0",
-    "expense_ratio": "0.74%",
+    "expense_ratio": "0.73%",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "min_sip_investment": 100,
     "elss_lock_in": "Nil",
@@ -33,13 +33,13 @@
     "fund_manager": "Prashant Jain",
     "launch_date": "01-Jan-2013",
     "aum_in_cr": 124983.04,
-    "nav": 2476.449,
-    "nav_date": "14-Dec-2026",
+    "nav": 2478.868,
+    "nav_date": "15-Dec-2026",
     "portfolio_turnover": "29",
     "face_value": null,
     "groww_rating": 5,
     "crisil_rating": null,
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-16"
   },
   {
     "scheme_name": "HDFC Focused Fund Direct Growth",
@@ -54,13 +54,13 @@
     "fund_manager": "Vinay Kulkarni",
     "launch_date": "01-Jan-2013",
     "aum_in_cr": 30230.02,
-    "nav": 292.439,
-    "nav_date": "14-Dec-2026",
+    "nav": 293.293,
+    "nav_date": "15-Dec-2026",
     "portfolio_turnover": "13",
     "face_value": null,
     "groww_rating": 5,
     "crisil_rating": null,
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-16"
   },
   {
     "scheme_name": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
@@ -75,19 +75,19 @@
     "fund_manager": "Vinay Kulkarni",
     "launch_date": "01-Jan-2013",
     "aum_in_cr": 16845.53,
-    "nav": 1606.144,
-    "nav_date": "14-Dec-2026",
+    "nav": 1607.434,
+    "nav_date": "15-Dec-2026",
     "portfolio_turnover": "32",
     "face_value": null,
     "groww_rating": 5,
     "crisil_rating": null,
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-16"
   },
   {
     "scheme_name": "HDFC Large Cap Fund Direct Growth",
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
     "isin": "INF179K01YV8",
-    "expense_ratio": "1.0%",
+    "expense_ratio": "0.99%",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "min_sip_investment": 100,
     "elss_lock_in": "Nil",
@@ -96,12 +96,12 @@
     "fund_manager": "Prashant Jain",
     "launch_date": "01-Jan-2013",
     "aum_in_cr": 41863.23,
-    "nav": 1302.04,
-    "nav_date": "14-Dec-2026",
+    "nav": 1300.544,
+    "nav_date": "15-Dec-2026",
     "portfolio_turnover": "18",
     "face_value": null,
     "groww_rating": 4,
     "crisil_rating": null,
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-16"
   }
 ]
